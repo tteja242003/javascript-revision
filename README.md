@@ -25,7 +25,7 @@ For every concept, I will:
 
 ## 📂 Repository Structure
 
-Topics and practice files will be added gradually as I complete each concept.
+1. variables  - ✅
 
 ## 📈 My Commitment
 
