@@ -23,9 +23,10 @@ For every concept, I will:
 4. Solve coding exercises.
 5. Document my learning and progress.
 
-## 📂 Repository Structure
+## 📂 Completed Concepts
 
 1. variables  - ✅
+2. operators  - ✅
 
 ## 📈 My Commitment
 
