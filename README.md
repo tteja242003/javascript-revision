@@ -27,7 +27,7 @@ For every concept, I will:
 
 1. variables  - ✅
 2. operators  - ✅
-
+3. data types - ✅
 ## 📈 My Commitment
 
 I believe consistency is the key to improvement.
